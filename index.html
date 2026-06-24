@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Prep Console — Interview Readiness Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="console-header">
+  <div class="header-left">
+    <p class="eyebrow">FULLSTACK .NET + REACT &mdash; INTERVIEW PREP</p>
+    <h1>PREP CONSOLE</h1>
+    <p class="header-sub" id="headerSub">Loading station data&hellip;</p>
+  </div>
+
+  <div class="header-right">
+    <div class="gauge-wrap">
+      <svg class="gauge" id="gaugeSvg" viewBox="0 0 200 200" role="img" aria-label="Overall readiness percentage">
+        <!-- ticks + rings injected by JS -->
+      </svg>
+      <div class="gauge-readout">
+        <span class="gauge-pct" id="gaugePct">0%</span>
+        <span class="gauge-label">READY</span>
+      </div>
+    </div>
+    <button class="reset-btn" id="resetBtn" type="button">Reset progress</button>
+  </div>
+</header>
+
+<nav class="week-tabs" id="weekTabs" aria-label="Filter by week">
+  <button class="tab active" data-week="all" type="button">All</button>
+  <button class="tab" data-week="1" type="button">Week 1</button>
+  <button class="tab" data-week="2" type="button">Week 2</button>
+  <button class="tab" data-week="3" type="button">Week 3</button>
+  <button class="tab" data-week="4" type="button">Week 4</button>
+</nav>
+
+<main id="stationGrid"></main>
+
+<footer class="console-footer">
+  <p>
+    Progress is saved with <code>localStorage</code> in this browser only &mdash; it won't follow you to another
+    browser or device, and clearing site data will reset it. <span id="lastSaved"></span>
+  </p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
